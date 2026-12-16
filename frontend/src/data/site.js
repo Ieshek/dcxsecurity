@@ -389,12 +389,12 @@ export const INSTALLATIONS = [
     location: "Aligarh",
   },
   {
-    image: "https://cdn.postimage.me/2026/05/30/WhatsApp-Image-2026-05-30-at-22.45.16.jpeg",
+    image: "https://i.postimg.cc/3J9JwJmW/Whats-App-Image-2026-05-30-at-22-45-16.jpg",
     title: "Installed at Residential Villa",
     location: "Meerut",
   },
   {
-    image: "https://i.postimg.cc/3J9JwJmW/Whats-App-Image-2026-05-30-at-22-45-16.jpg",
+    image: "https://i.postimg.cc/VL4LNLnk/Whats-App-Image-2026-05-30-at-22-29-33.jpg",
     title: "Installed at Ashutosh parashar Jewellers",
     location: "Firozabad",
   },
