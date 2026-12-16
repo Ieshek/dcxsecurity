@@ -34,9 +34,9 @@ const PRODUCT_IMG = {
   defender300: "https://i.postimg.cc/Sx6JyMYv/Whats-App-Image-2026-05-06-at-23-27-16.jpg",
   panic: "https://i.postimg.cc/FKT8cTJ7/Whats-App-Image-2026-05-06-at-23-13-44.jpg",
   commercialdefender: "https://i.postimg.cc/52B6xCQs/Whats-App-Image-2026-05-06-at-23-25-03.jpg",
-  defendersmall: "https://cdn.postimage.me/2026/06/02/WhatsApp-Image-2026-06-02-at-23.04.35.jpeg",
+  defendersmall: "https://i.postimg.cc/HnS882Xj/Whats-App-Image-2026-06-02-at-23-04-35.jpg",
   fire: "https://i.postimg.cc/NfKMrThG/Whats-App-Image-2026-05-03-at-21-00-53.jpg",
-  smoke: "https://cdn.postimage.me/2026/08/22/WhatsApp-Image-2026-05-27-at-07.33.30.jpeg",
+  smoke: "https://i.postimg.cc/jSYtQfcb/Whats-App-Image-2026-05-27-at-07-33-30.jpg",
   glass: "https://i.postimg.cc/HsFL0xdC/Whats-App-Image-2026-05-03-at-21-01-01.jpg",
   curtain: "https://i.postimg.cc/L8f8xp6w/Whats-App-Image-2026-05-03-at-21-01-02.jpg",
   outdoor: "https://i.postimg.cc/hPNG8jcW/Whats-App-Image-2026-05-03-at-21-01-01-(2).jpg",
@@ -44,9 +44,10 @@ const PRODUCT_IMG = {
   beam: "https://i.postimg.cc/RZfZgBZ5/Whats-App-Image-2026-05-03-at-21-01-03.jpg",
   door: "https://i.postimg.cc/28g5d6ms/Whats-App-Image-2026-05-03-at-21-01-02-(1).jpg",
   gas: "https://i.postimg.cc/wBwZJwsy/Whats-App-Image-2026-05-06-at-22-47-26.jpg",
-  outdoor_siren_pro: "https://cdn.postimage.me/2026/08/22/WhatsApp-Image-2026-05-28-at-09.20.55.jpeg",
-  solar_outdoor_siren: "https://cdn.postimage.me/2026/08/22/WhatsApp-Image-2026-05-28-at-09.20.56.jpeg",
-  outdoor_siren_pro100: "https://cdn.postimage.me/2026/08/22/WhatsApp-Image-2026-05-28-at-09.20.58.jpeg",
+  outdoor_siren_pro: "https://i.postimg.cc/25G7z4yd/Whats-App-Image-2026-05-28-at-09-20-55.jpg",
+  solar_outdoor_siren: "https://i.postimg.cc/bvg9zQrn/Whats-App-Image-2026-05-28-at-09-20-58.jpg",
+  outdoor_siren_pro100: "https://i.postimg.cc/9fbYWG0Z/Whats-App-Image-2026-05-28-at-09-20-56.jpg",
+  infrared40feet: "https://i.postimg.cc/141q0t4V/Whats-App-Image-2026-12-16-at-11-33-29.jpg",
 };
 
 export const PRODUCTS = [
@@ -61,9 +62,19 @@ export const PRODUCTS = [
     features: ["Dual-tech detection", "Pet immune", "24x7 protection", "Low power draw"],
   },
   {
+    id: "infrared40feet",
+    name: "Infrared 40 Feet",
+    mrp: 29950, offerPrice: 22500,
+    image: PRODUCT_IMG.infrared40feet,
+    category: "Sensor",
+    description:
+      "Advanced motion detection using dual infrared and microwave technology for unauthorized movement detection and 24x7 protection.",
+    features: ["Dual-tech detection", "Pet immune", "24x7 protection", "Low power draw"],
+  },
+  {
     id: "defender100",
     name: "Defender-100",
-    mrp: 33950, offerPrice: 28500,
+    mrp: 35950, offerPrice: 30500,
     image: PRODUCT_IMG.defender100,
     category: "Control",
     description:
@@ -82,7 +93,7 @@ export const PRODUCTS = [
   {
     id: "defender200",
     name: "Defender-200",
-    mrp: 34950, offerPrice: 28500,
+    mrp: 36950, offerPrice: 30500,
     image: PRODUCT_IMG.defender200,
     category: "Control",
     description:
@@ -92,7 +103,7 @@ export const PRODUCTS = [
   {
     id: "defender300",
     name: "Defender-300",
-    mrp: 49950, offerPrice: 40500,
+    mrp: 51950, offerPrice: 42500,
     image: PRODUCT_IMG.defender300,
     category: "Control",
     description:
@@ -102,7 +113,7 @@ export const PRODUCTS = [
   {
     id: "defender-4-2",
     name: "Defender(4.2inch)",
-    mrp: 42950, offerPrice: 36500,
+    mrp: 44950, offerPrice: 38500,
     image: PRODUCT_IMG.defendersmall,
     category: "Control",
     description:
@@ -112,7 +123,7 @@ export const PRODUCTS = [
   {
     id: "commercial-defender",
     name: "Commercial Defender Hub",
-    mrp: 37950, offerPrice: 33950,
+    mrp: 39950, offerPrice: 35950,
     image: PRODUCT_IMG.commercialdefender,
     category: "Control",
     description:
@@ -348,32 +359,32 @@ export const INSTALLATIONS = [
 
   },
   {
-    image: "https://cdn.postimage.me/2026/05/28/WhatsApp-Image-2026-05-24-at-23.12.19.jpeg",
+    image: "https://i.postimg.cc/15M5z56k/Whats-App-Image-2026-05-24-at-23-12-19.jpg",
     title: "Installed at Raj Jewellers",
     location: "Agra",
   },
   {
-    image: "https://cdn.postimage.me/2026/05/28/WhatsApp-Image-2026-05-24-at-23.16.14.jpeg",
+    image: "https://i.postimg.cc/CLJLKLkT/Whats-App-Image-2026-05-24-at-23-16-14.jpg",
     title: "Installed at Shree Jewellers",
     location: "Agra",
   },
   {
-    image: "https://cdn.postimage.me/2026/05/28/WhatsApp-Image-2026-05-24-at-23.23.19.jpeg",
+    image: "https://i.postimg.cc/m2V2r2Cs/Whats-App-Image-2026-05-24-at-23-23-19.jpg",
     title: "Installed at Kisna Jewellers",
     location: "Agra",
   },
   {
-    image: "https://cdn.postimage.me/2026/05/28/WhatsApp-Image-2026-05-24-at-23.24.17.jpeg",
+    image: "https://i.postimg.cc/fT5TbTms/Whats-App-Image-2026-05-24-at-23-24-17.jpg",
     title: "Installed at Wadhwa Jewellers",
     location: "Agra",
   },
   {
-    image: "https://cdn.postimage.me/2026/05/30/WhatsApp-Image-2026-05-30-at-22.25.53.jpeg",
+    image: "https://i.postimg.cc/dtnt0trq/Whats-App-Image-2026-05-30-at-22-25-53.jpg",
     title: "Installed at Hero Honda Showroom",
     location: "Agra",
   },
   {
-    image: "https://cdn.postimage.me/2026/05/30/WhatsApp-Image-2026-05-30-at-22.26.00.jpeg",
+    image: "https://i.postimg.cc/PrKrqrYr/Whats-App-Image-2026-05-30-at-22-26-00.jpg",
     title: "Installed at TVS Showroom",
     location: "Aligarh",
   },
@@ -383,17 +394,17 @@ export const INSTALLATIONS = [
     location: "Meerut",
   },
   {
-    image: "https://cdn.postimage.me/2026/05/30/WhatsApp-Image-2026-05-30-at-22.29.33.jpeg",
+    image: "https://i.postimg.cc/3J9JwJmW/Whats-App-Image-2026-05-30-at-22-45-16.jpg",
     title: "Installed at Ashutosh parashar Jewellers",
     location: "Firozabad",
   },
   {
-    image: "https://cdn.postimage.me/2026/05/30/WhatsApp-Image-2026-05-30-at-22.42.17.jpeg",
+    image: "https://i.postimg.cc/vHXHmHfm/Whats-App-Image-2026-05-30-at-22-42-17.jpg",
     title: "Installed at Yashika Diamond Pvt. Ltd. ",
     location: "Noida",
   },
   {
-    image: "https://i.ibb.co/zTQxWCb4/Whats-App-Image-2026-05-30-at-23-12-08.jpg",
+    image: "https://i.postimg.cc/wTFTBTL7/Whats-App-Image-2026-05-30-at-23-12-08.jpg",
     title: "Installed at Residential mansion ",
     location: "aligarh",
   }
